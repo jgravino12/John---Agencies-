@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Agencies - Travel Beyond Limits</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+    header {
+        background: #0077b6;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+    nav {
+        background: #023e8a;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 10px 0;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 8px 15px;
+        border-radius: 4px;
+    }
+    nav a:hover {
+        background: #0096c7;
+    }
+    .hero {
+        height: 80vh;
+        background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        font-size: 2.5em;
+        font-weight: bold;
+        animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    section {
+        padding: 50px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .services, .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        flex: 1 1 calc(33% - 20px);
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    .gallery img {
+        width: 100%;
+        border-radius: 8px;
+        transition: transform 0.3s;
+    }
+    .gallery img:hover {
+        transform: scale(1.05);
+    }
+    form {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 500px;
+        margin: auto;
+    }
+    input, textarea, button {
+        padding: 10px;
+        font-size: 1em;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    button {
+        background: #0077b6;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #0096c7;
+    }
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #023e8a;
+        color: white;
+        margin-top: 20px;
+    }
+    @media (max-width: 768px) {
+        .card {
+            flex: 1 1 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>John Agencies</h1>
+    <p>Travel Beyond Limits</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    Explore the World with Us 🌍
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>✈ Flight Bookings</h3>
+            <p>Find the best deals to any destination worldwide.</p>
+        </div>
+        <div class="card">
+            <h3>🏨 Hotel Reservations</h3>
+            <p>Luxury or budget stays, always with great discounts.</p>
+        </div>
+        <div class="card">
+            <h3>🗺 Guided Tours</h3>
+            <p>Experience destinations with local expert guides.</p>
+        </div>
+    </div>
+</section>
+
+<section id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Paris">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff" alt="Maldives">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="New York">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="sendEmail(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 John Agencies. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function sendEmail(event) {
+        event.preventDefault();
+        alert("Thank you for contacting John Agencies! We'll get back to you soon.");
+    }
+</script>
+
+</body>
+</html>
